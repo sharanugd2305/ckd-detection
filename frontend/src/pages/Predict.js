@@ -470,7 +470,7 @@ function PredictContent({getToken,isSignedIn}){
               {loading?(
                 <span style={{display:'flex',alignItems:'center',justifyContent:'center',gap:10}}>
                   <span style={{width:16,height:16,border:'2px solid rgba(255,255,255,.3)',borderTop:'2px solid #fff',borderRadius:'50%',display:'inline-block',animation:'spin .8s linear infinite'}}/>
-                  Analysing with {modelInfo?.winner || 'Random Forest'}...
+                  Analysing with {modelInfo?.winner || 'XGBoost'}...
                 </span>
               ):`Run CKD Analysis →`}
             </button>
