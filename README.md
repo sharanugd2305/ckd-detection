@@ -99,7 +99,7 @@ The app has not been deployed yet. These steps deploy the React frontend to Verc
 4. Set the **Build Command** to `pip install -r requirements-deploy.txt`.
 5. Set the **Start Command** to `gunicorn --bind 0.0.0.0:$PORT app:app`.
 6. Deploy the service and copy its public URL.
-7. In the Render service environment settings, set `CORS_ALLOWED_ORIGINS` to the Vercel site URL after creating the frontend deployment. For local development, the default allows `localhost:3000`.
+7. In the Render service environment settings, set `CORS_ALLOWED_ORIGINS` to the Vercel site URL after creating the frontend deployment. The backend default also includes `https://nephroscan.vercel.app`; for local development it also allows `localhost:3000`.
 
 For persistent signed-in prediction history, configure a PostgreSQL database and set `DATABASE_URL` in Render. The default SQLite database is suitable for local development, but its data may not persist across hosted service restarts or redeployments. Set `CLERK_SECRET_KEY` only if Clerk authentication is enabled.
 
